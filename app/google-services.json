@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "137624450041",
+    "project_id": "elearning-app-cf269",
+    "storage_bucket": "elearning-app-cf269.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137624450041:android:dd8eee43e51326504d0328",
+        "android_client_info": {
+          "package_name": "com.benjaminnkoa.mye_learning_application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQa4viUWcb6UFqc5SjLN_a5JWczfjdIwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:137624450041:android:de1a25a488b718e34d0328",
+        "android_client_info": {
+          "package_name": "com.example.hen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQa4viUWcb6UFqc5SjLN_a5JWczfjdIwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
